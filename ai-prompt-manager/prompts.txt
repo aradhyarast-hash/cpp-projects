@@ -1,0 +1,12 @@
+2
+debug my code
+solution to my code
+act as a senior software engineer analyse my code to identify the bug, explain why it happens and suggest to fix it.
+3
+DSA roadmap
+education
+create a structured roadmap to master data structures and algorithm from begginer to advanced level.
+1
+explain DSA solution 
+programming
+you are a DSA mentor , explain the olution to the following problem step by step, including intuition, brute force approach and the optimisation, time complexity and space complexity.
